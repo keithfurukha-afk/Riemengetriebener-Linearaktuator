@@ -76,6 +76,7 @@ Working prototype (v0.1). Both firmware modes run on the hardware. The mounts ar
 | Motor mount | v1, v2 | v2 raised the platform and added recesses for the motor boss and pulley. |
 
 The full list of problems and how I solved them is in [`docs/design-notes.md`](docs/design-notes.md).
+I forgot to save v1 of the Idler mount and Motor mount, so only v2 of both is provided.
 
 ## Next steps
 
