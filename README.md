@@ -87,4 +87,4 @@ The full list of problems and how I solved them is in [`docs/design-notes.md`](d
 
 ## License
 
-TBD (an MIT license is a common choice for hobby projects).
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
