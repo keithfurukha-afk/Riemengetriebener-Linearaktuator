@@ -3,7 +3,11 @@
 
 > Konstruktion und Entwicklung eines riemengetriebenen Linearaktuators mit 3D-gedruckten Bauteilen, ESP32 und manueller sowie automatisierter Schrittmotorsteuerung.
 
-![Demo of the actuator moving back and forth](docs/images/demo.gif)
+## Demonstration
+
+| Automatic Motion | Manual Jog Control |
+|---|---|
+| ![](Docs/images/demo_motionTest.gif) | ![](Docs/images/demo_manualJog.gif) |
 
 ## Overview
 
