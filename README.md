@@ -88,8 +88,8 @@ Working prototype (v0.1). Both firmware modes run on the hardware. The mounts ar
 |---|---|---|
 | Base | v1 | Custom end stoppers for more travel, lowered side for the belt. Rail holes need realigning for v2. |
 | Carriage plate | v1 | Belt tied into two pockets with zip ties. |
-| Idler mount | v1, v2 | v2 added spacers so the idler can be tight and still turn. |
-| Motor mount | v1, v2 | v2 raised the platform and added recesses for the motor boss and pulley. |
+| Idler mount | [v1](Docs/images/IdlerMount.png), v2 | v2 added spacers so the idler can be tight and still turn. |
+| Motor mount | [v1](Docs/images/MotorMount.png), v2 | v2 raised the platform and added recesses for the motor boss and pulley. |
 
 The full list of problems and how I solved them is in [`docs/design-notes.md`](docs/design-notes.md).
 I forgot to save v1 of the Idler mount and Motor mount, so only v2 of both is provided.
