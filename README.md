@@ -36,7 +36,7 @@ Working prototype (v0.1). Both firmware modes run on the hardware. The mounts ar
 | Parameter | Value |
 |---|---|
 | Rail | MGN9C, 150 mm long |
-| Usable travel | TBD (to be measured) |
+| Usable travel | 120.5 mm |
 | Motor | NEMA 17, StepperOnline 17HE12-1204S, 1.2 A per phase |
 | Driver | TMC2209 V2.0 |
 | Controller | ESP32 dev board (USB-C) |
