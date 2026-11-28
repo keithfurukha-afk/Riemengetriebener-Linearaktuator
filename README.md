@@ -9,6 +9,16 @@
 |---|---|
 | <img src="Docs/images/demo_motionTest.gif" width="300"> | <img src="Docs/images/demo_manualJog.gif" width="300"> |
 
+
+## Physical Prototype
+
+The assembled prototype consists of custom-designed 3D-printed components, an MGN9 linear guide and a NEMA 17 stepper motor with a GT2 belt drive.
+
+<p align="center">
+  <img src="Docs/images/Prototype.jpg" width="500">
+</p>
+
+
 ## Overview
 
 A compact linear actuator: a carriage on an MGN9C rail, pulled by a GT2 timing belt, driven by a NEMA 17 stepper motor through a TMC2209 driver and controlled by an ESP32. The base, carriage plate, idler mount and motor mount are 3D printed.
