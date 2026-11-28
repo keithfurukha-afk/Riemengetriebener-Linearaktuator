@@ -56,12 +56,12 @@ Working prototype (v0.1). Both firmware modes run on the hardware. The mounts ar
 
 ```
 .
-├── CAD_files/        STL files for each part and the assembly (STEP)
+├── CAD/        STL files for each part and the assembly (STEP)
+├── Docs/             design notes and images
 ├── Electronics/      wiring diagrams for both firmware modes
 ├── Firmware/
-│   ├── LA_Motion_Test/
+│   ├── MotionTest/
 │   └── ManualJog/
-├── docs/             design notes and images
 ├── bom/              bill of materials (bom.csv)
 ├── drawings/         technical drawings (PDF)
 └── README.md
