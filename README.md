@@ -16,7 +16,7 @@ The assembled linear actuator features custom-designed
 3D-printed components, an MGN9 linear guide and a 
 NEMA 17 stepper motor with a GT2 belt drive.
 
-<p align="center">
+<p align="left">
   <img src="Docs/images/Assembly.png" width="500">
 </p>
 
