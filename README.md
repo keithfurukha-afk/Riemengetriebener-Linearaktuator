@@ -1,6 +1,7 @@
-# Belt-Driven Linear Actuator
+# Riemengetriebener-Linearaktuator
+ 
 
-> **Kurzbeschreibung (Deutsch):** Konstruktion und Entwicklung eines riemengetriebenen Linearaktuators mit 3D-gedruckten Bauteilen, ESP32 und manueller sowie automatisierter Schrittmotorsteuerung.
+> Konstruktion und Entwicklung eines riemengetriebenen Linearaktuators mit 3D-gedruckten Bauteilen, ESP32 und manueller sowie automatisierter Schrittmotorsteuerung.
 
 ![Demo of the actuator moving back and forth](docs/images/demo.gif)
 
