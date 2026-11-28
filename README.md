@@ -59,7 +59,7 @@ Working prototype (v0.1). Both firmware modes run on the hardware. The mounts ar
 
 ## Getting started
 
-1. Print the parts from `CAD_files/` (see [design notes](docs/design-notes.md) for hole sizes and tolerances).
+1. Print the parts from `CAD/` (see [design notes](docs/design-notes.md) for hole sizes and tolerances).
 2. Assemble the rail, base, motor mount, idler mount and carriage plate. The belt is fastened to the carriage plate with zip ties.
 3. Wire the ESP32, TMC2209, motor and 12 V supply as shown in `Electronics/`. Put a 100 uF capacitor across the driver's motor supply pins.
 4. Open the sketch you want in the Arduino IDE (`Firmware/MotionTest/MotionTest.ino` or `Firmware/ManualJog/ManualJog.ino`), select your ESP32 board and upload.
