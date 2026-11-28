@@ -33,7 +33,7 @@ Working prototype (v0.1). Both firmware modes run on the hardware. The mounts ar
 ## Features
 
 - **Manual jog:** move the carriage with push buttons (`Firmware/ManualJog`).
-- **Automatic motion test:** repeated back-and-forth movement (`Firmware/LA_Motion_Test`).
+- **Automatic motion test:** repeated back-and-forth movement (`Firmware/Motion_Test`).
 - **Mechanical end stoppers** on the base as a safety net if the code drives the carriage too far.
 
 ## Repository structure
