@@ -45,7 +45,8 @@ Connects the belt to the MGN9C carriage.
 - **Problems that remain:**
   - The circular recesses came out flattened in the print. I expected some of this, but the extra tolerance I added did not fix it.
   - The motor screw holes are still too low.
-- **Plan for v3:** adjust the hole height and find a way to print the mount so the holes lie flat and do not disturb the print.
+  - The motor shaft passes through a 6.5 mm through hole, which I made large so the shaft can spin comfortably. Because of the misalignment, I still had to cut the hole open a little during assembly.
+- **Plan for v3:** adjust the hole height, add more clearance around the motor shaft hole, and find a way to print the mount so the holes lie flat and do not disturb the print.
 
 ---
 
@@ -55,7 +56,8 @@ Connects the belt to the MGN9C carriage.
 |---|---|---|
 | M3 clearance holes (motor mount, carriage plate) | 3.4 mm | Screw passes through comfortably |
 | M3 holes in the base | 2.6 mm | Screw cuts its own thread in the plastic |
-| M5 holes (idler mount) | 5.6mm | Bolt and nut for the idler |
+| M5 holes (idler mount) | 5.6 mm | Bolt and nut for the idler |
+| Stepper motor shaft hole (motor mount, through hole) | 6.5 mm | Clearance so the shaft spins freely; more needed in v3 |
 
 I wanted to model real threads at first, but that seemed too complicated. Since I knew I wanted screws, the simplest solution was to make the holes slightly small so the screws cut their own thread.
 
@@ -78,6 +80,7 @@ All parts have **fillets around the edges** to reduce elephant's foot on the pri
 | 9 | Motor screw holes too low | Modeling error | Fix in v3 |
 | 10 | Idler mount clearance holes 2.6 mm | Design mistake | Change to 3.4 mm in v3 |
 | 11 | Parts use more material than needed | First iteration was not optimized | Reduce material in the next revision |
+| 12 | Shaft through hole too tight in the assembly | Misalignment between motor and mount | Cut the hole open a little by hand; add more clearance in v3 |
 
 ---
 
@@ -90,7 +93,7 @@ All parts have **fillets around the edges** to reduce elephant's foot on the pri
 
 ## 6. Next revision (v3 / base v2)
 
-- Motor mount v3: raise the screw holes, fix the boss recesses, print so the holes are flat.
+- Motor mount v3: raise the screw holes, fix the boss recesses, add more clearance to the shaft hole, print so the holes are flat.
 - Idler mount v3: correct the clearance holes to 3.4 mm.
 - Base v2: align the holes to the rail, thicker stoppers.
 - Print in PETG and reduce material across all parts.
