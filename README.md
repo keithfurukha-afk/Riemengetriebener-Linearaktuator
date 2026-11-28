@@ -7,7 +7,7 @@
 
 | Automatic Motion | Manual Jog Control |
 |---|---|
-| ![](Docs/images/demo_motionTest.gif) |  ![](Docs/images/demo_manualJog.gif) |
+| <img src="Docs/images/demo_motionTest.gif" width="300"> | <img src="Docs/images/demo_manualJog.gif" width="300"> |
 
 ## Overview
 
