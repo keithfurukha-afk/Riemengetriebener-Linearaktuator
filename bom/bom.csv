@@ -1,0 +1,22 @@
+Item,Category,Part,Description,Qty,Supplier,Unit price (EUR),Link,Notes
+1,Purchased,Linear rail + carriage,"MGN9C linear rail with carriage (QUARKZMAN)",1,Amazon.de,13.19,https://www.amazon.de/dp/B0G1LXP3RH,"Rail length: 150 mm"
+2,Purchased,Stepper driver,"TMC2209 V2.0 stepper driver (Gerui)",1,Amazon.de,9.99,https://www.amazon.de/dp/B0D6R7YCRT,"Pack of 2, 1 used; includes heatsink"
+3,Purchased,Stepper motor,"NEMA 17 stepper, 42 x 42 x 30 mm (StepperOnline 17HE12-1204S)",1,Amazon.de,10.99,https://www.amazon.de/dp/B0B93L4H57,"1.2 A per phase"
+4,Purchased,Idler pulley,"GT2 20-tooth idler pulley with bearing, 5 mm bore (Saipor)",1,Amazon.de,8.59,https://www.amazon.de/dp/B092T9QB9S,"Pack of 5, 1 used; mounted with an M5 bolt and nut"
+5,Purchased,Timing belt set,"GT2 timing belt set (Dadabig)",1,Amazon.de,6.99,https://www.amazon.de/dp/B07XHRQ8H1,"1 x 5 m GT2 belt; also contains 8 x 20T pulleys (no bearing), 16 grub screws and 1 Allen key"
+6,Purchased,Drive pulley,"GT2 20-tooth pulley, 5 mm bore, no bearing",1,Amazon.de,incl. in item 5,https://www.amazon.de/dp/B07XHRQ8H1,"From item 5 (pack of 8, 1 used); fixed to the motor shaft with a grub screw"
+7,Purchased,Power supply,"12 V 5 A switching power supply (ZSTG)",1,Amazon.de,10.99,https://www.amazon.de/dp/B0GTLSRM91,"Model: YM-1250"
+8,Purchased,Screw and nut set (M5),"M5 screws, nuts and washers assortment (Myhongle)",1,Amazon.de,7.99,https://www.amazon.de/dp/B0DD3MFY31,"Used for the idler"
+9,Purchased,Microcontroller,"ESP32 dev board with USB-C (Makeroo)",1,Makeroo.de,5.39,https://makeroo.de/products/esp32-wifibluetooth-entwicklungsboard-mit-usb-c,
+10,Purchased,Screw set (M3),"M3 screw assortment kit",1,AliExpress,TBD,,"Motor and carriage mounting"
+11,Purchased,Capacitor,"Electrolytic capacitor across the driver motor supply",1,AliExpress,TBD,,"100 µF, 35 V"
+12,Purchased,Jumper wires,"Breadboard jumper wires",1,AliExpress,TBD,,
+13,Purchased,Push buttons,"Push buttons for manual jog",TBD,AliExpress,TBD,,
+14,Purchased,Breadboard,"Solderless breadboard",TBD,AliExpress,TBD,,
+15,Purchased,Zip ties,"Zip ties to fasten the belt to the carriage plate",TBD,TBD,TBD,,
+16,3D printed,Base,"Base.stl: rail mount, end stoppers, lowered belt side",1,University print lab,TBD,,"PLA (v1); PETG planned for v2"
+17,3D printed,Carriage plate,"MountingPlate.stl: carriage-to-belt connection",1,University print lab,TBD,,"PLA; PETG planned"
+18,3D printed,Idler mount,"idler_mount.stl: holds the idler pulley",1,University print lab,TBD,,"PLA (v2); PETG planned"
+19,3D printed,Motor mount,"Motormount.stl: holds the stepper motor",1,University print lab,TBD,,"PLA (v2); PETG planned for v3"
+,,,,,,,,
+,,Total (known prices),,,,74.12,,"Excludes items marked TBD"
