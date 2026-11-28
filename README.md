@@ -26,10 +26,7 @@ Working prototype (v0.1). Both firmware modes run on the hardware. The mounts ar
 | Controller | ESP32 dev board (USB-C) |
 | Supply voltage | 12 V, 5 A |
 | Belt and pulley | GT2 belt (2 mm pitch), 20-tooth drive pulley: 40 mm of travel per motor revolution |
-| Resolution | TBD (depends on the microstepping setting in the firmware) |
 | Max speed | TBD (to be measured) |
-| Max load | TBD (to be measured) |
-| Repeatability | TBD (to be measured) |
 | Printed parts material | PLA (PETG planned) |
 | Parts cost | about 74 EUR for the items with known prices, see [BOM](bom/bom.csv) |
 
