@@ -55,7 +55,7 @@ Connects the belt to the MGN9C carriage.
 |---|---|---|
 | M3 clearance holes (motor mount, carriage plate) | 3.4 mm | Screw passes through comfortably |
 | M3 holes in the base | 2.6 mm | Screw cuts its own thread in the plastic |
-| M5 holes (idler mount) | M5 clearance | Bolt and nut for the idler |
+| M5 holes (idler mount) | 5.6mm | Bolt and nut for the idler |
 
 I wanted to model real threads at first, but that seemed too complicated. Since I knew I wanted screws, the simplest solution was to make the holes slightly small so the screws cut their own thread.
 
