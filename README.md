@@ -10,12 +10,14 @@
 | <img src="Docs/images/demo_motionTest.gif" width="300"> | <img src="Docs/images/demo_manualJog.gif" width="300"> |
 
 
-## Physical Prototype
+## Assembled Linear Actuator
 
-The assembled prototype consists of custom-designed 3D-printed components, an MGN9 linear guide and a NEMA 17 stepper motor with a GT2 belt drive.
+The assembled linear actuator features custom-designed 
+3D-printed components, an MGN9 linear guide and a 
+NEMA 17 stepper motor with a GT2 belt drive.
 
 <p align="center">
-  <img src="Docs/images/Prototype.jpg" width="500">
+  <img src="Docs/images/Assembly.jpg" width="500">
 </p>
 
 
