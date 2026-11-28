@@ -55,7 +55,7 @@ Working prototype (v0.1). Both firmware modes run on the hardware. The mounts ar
 
 - The full parts list with links and prices is in [`bom/bom.csv`](bom/bom.csv).
 - Wiring diagrams are in [`Electronics/`](Electronics/).
-- Pin assignments: TBD (copy them from the top of the firmware sketches).
+- Pin assignments: DIR_PIN = 19; STEP_PIN = 18;
 
 ## Getting started
 
