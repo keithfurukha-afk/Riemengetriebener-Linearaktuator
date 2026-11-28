@@ -17,7 +17,7 @@ The assembled linear actuator features custom-designed
 NEMA 17 stepper motor with a GT2 belt drive.
 
 <p align="center">
-  <img src="Docs/images/Assembly.jpg" width="500">
+  <img src="Docs/images/Assembly.png" width="500">
 </p>
 
 
