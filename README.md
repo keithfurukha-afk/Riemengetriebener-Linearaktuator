@@ -1,2 +1,92 @@
-# Riemengetriebener-Linearaktuator
-Konstruktion und Entwicklung eines riemengetriebenen Linearaktuators mit 3D-gedruckten Bauteilen, ESP32 und manueller sowie automatisierter Schrittmotorsteuerung.
+# Belt-Driven Linear Actuator
+
+> **Kurzbeschreibung (Deutsch):** Konstruktion und Entwicklung eines riemengetriebenen Linearaktuators mit 3D-gedruckten Bauteilen, ESP32 und manueller sowie automatisierter Schrittmotorsteuerung.
+
+![Demo of the actuator moving back and forth](docs/images/demo.gif)
+
+## Overview
+
+A compact linear actuator: a carriage on an MGN9C rail, pulled by a GT2 timing belt, driven by a NEMA 17 stepper motor through a TMC2209 driver and controlled by an ESP32. The base, carriage plate, idler mount and motor mount are 3D printed.
+
+The project covers the full chain from mechanical design (CAD, tolerances for 3D printing) through electronics (stepper driver, wiring) to firmware (manual and automatic control).
+
+## Status
+
+Working prototype (v0.1). Both firmware modes run on the hardware. The mounts are on their second iteration, and a third is planned (see [Next steps](#next-steps)).
+
+## Specifications
+
+| Parameter | Value |
+|---|---|
+| Rail | MGN9C, 150 mm long |
+| Usable travel | TBD (to be measured) |
+| Motor | NEMA 17, StepperOnline 17HE12-1204S, 1.2 A per phase |
+| Driver | TMC2209 V2.0 |
+| Controller | ESP32 dev board (USB-C) |
+| Supply voltage | 12 V, 5 A |
+| Belt and pulley | GT2 belt (2 mm pitch), 20-tooth drive pulley: 40 mm of travel per motor revolution |
+| Resolution | TBD (depends on the microstepping setting in the firmware) |
+| Max speed | TBD (to be measured) |
+| Max load | TBD (to be measured) |
+| Repeatability | TBD (to be measured) |
+| Printed parts material | PLA (PETG planned) |
+| Parts cost | about 74 EUR for the items with known prices, see [BOM](bom/bom.csv) |
+
+## Features
+
+- **Manual jog:** move the carriage with push buttons (`Firmware/ManualJog`).
+- **Automatic motion test:** repeated back-and-forth movement (`Firmware/LA_Motion_Test`).
+- **Mechanical end stoppers** on the base as a safety net if the code drives the carriage too far.
+
+## Repository structure
+
+```
+.
+├── CAD_files/        STL files for each part and the assembly (STEP)
+├── Electronics/      wiring diagrams for both firmware modes
+├── Firmware/
+│   ├── LA_Motion_Test/
+│   └── ManualJog/
+├── docs/             design notes and images
+├── bom/              bill of materials (bom.csv)
+├── drawings/         technical drawings (PDF)
+└── README.md
+```
+
+## Hardware
+
+- The full parts list with links and prices is in [`bom/bom.csv`](bom/bom.csv).
+- Wiring diagrams are in [`Electronics/`](Electronics/).
+- Pin assignments: TBD (copy them from the top of the firmware sketches).
+
+## Getting started
+
+1. Print the parts from `CAD_files/` (see [design notes](docs/design-notes.md) for hole sizes and tolerances).
+2. Assemble the rail, base, motor mount, idler mount and carriage plate. The belt is fastened to the carriage plate with zip ties.
+3. Wire the ESP32, TMC2209, motor and 12 V supply as shown in `Electronics/`. Put a 100 uF capacitor across the driver's motor supply pins.
+4. Open the sketch you want in the Arduino IDE (`Firmware/LA_Motion_Test/LA_Motion_Test.ino` or `Firmware/ManualJog/ManualJog.ino`), select your ESP32 board and upload.
+
+**Safety:** wire everything with the 12 V supply unplugged, plug it in last and unplug it first, and never connect or disconnect the motor while the supply is on.
+
+## Design iterations
+
+| Part | Versions | Main change |
+|---|---|---|
+| Base | v1 | Custom end stoppers for more travel, lowered side for the belt. Rail holes need realigning for v2. |
+| Carriage plate | v1 | Belt tied into two pockets with zip ties. |
+| Idler mount | v1, v2 | v2 added spacers so the idler can be tight and still turn. |
+| Motor mount | v1, v2 | v2 raised the platform and added recesses for the motor boss and pulley. |
+
+The full list of problems and how I solved them is in [`docs/design-notes.md`](docs/design-notes.md).
+
+## Next steps
+
+- Motor mount v3: raise the screw holes, fix the boss recesses, add shaft clearance and print the holes flat.
+- Idler mount v3: correct the clearance holes to 3.4 mm.
+- Base v2: align the holes with the rail, make the stoppers thicker.
+- Reprint in PETG and reduce material use.
+- Measure travel, speed, load and repeatability and fill in the specification table.
+
+## License
+
+TBD (an MIT license is a common choice for hobby projects).
