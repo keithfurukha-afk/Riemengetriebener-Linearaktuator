@@ -2,7 +2,7 @@
 
 Compact belt-driven linear actuator built on an MGN9C rail, with 3D-printed mounts. This document records the design choices, the problems I ran into and how I solved (or plan to solve) them.
 
-**Main components:** MGN9C rail and carriage, NEMA 17 stepper (StepperOnline 17HE12-1204S), TMC2209 driver, ESP32, 12 V supply, timing belt with motor pulley and 16 mm idler.
+**Main components:** MGN9C rail and carriage, NEMA 17 stepper (StepperOnline 17HE12-1204S), TMC2209v2.0 driver, ESP32, 12 V supply, timing belt with motor pulley and 16 mm idler.
 
 ---
 
