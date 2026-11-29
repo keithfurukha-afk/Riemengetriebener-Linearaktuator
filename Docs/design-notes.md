@@ -94,7 +94,7 @@ All parts have **fillets around the edges** to reduce elephant's foot on the pri
 ## 6. Next revision (v3 / base v2)
 
 - Motor mount v3: raise the screw holes, fix the boss recesses, add more clearance to the shaft hole, print so the holes are flat.
-- Idler mount v3: correct the clearance holes to 3.4 mm.
+- Idler mount v3: correct the clearance holes to 3.5 mm.
 - Base v2: align the holes to the rail, thicker stoppers.
 - Print in PETG and reduce material across all parts.
 - Buy calipers for accurate measurements.
