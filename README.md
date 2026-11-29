@@ -97,7 +97,7 @@ I forgot to save v1 of the Idler mount and Motor mount, so only v2 of both is pr
 ## Next steps
 
 - Motor mount v3: raise the screw holes, fix the boss recesses, add shaft clearance and print the holes flat.
-- Idler mount v3: correct the clearance holes to 3.4 mm.
+- Idler mount v3: correct the clearance holes to 3.5 mm.
 - Base v2: align the holes with the rail, make the stoppers thicker.
 - Reprint in PETG and reduce material use.
 - Measure travel, speed, load and repeatability and fill in the specification table.
