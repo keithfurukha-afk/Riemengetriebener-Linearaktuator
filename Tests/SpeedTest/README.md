@@ -4,7 +4,7 @@ I wanted to find out how fast my linear actuator can move before it stops workin
 
 ## How it works
 
-1. **Arduino sketch** (`Firmware/SpeedTest_Cyclic/SpeedTest_Cyclic.ino`): moves the carriage back and forth. It is almost the same as the motion test sketch. The max speed and the acceleration are variables at the top that I change for each test. After every move it prints the travel time to the serial port.
+1. **Arduino sketch** (`Firmware/SpeedTest_Cyclic/motionTest_Cyclic.ino`): moves the carriage back and forth. It is almost the same as the motion test sketch. The max speed and the acceleration are variables at the top that I change for each test. After every move it prints the travel time to the serial port.
 2. **Logger script** (`scripts/log_serial.py`): reads the serial port and saves every move in a CSV file.
 3. **Analysis script** (`scripts/main.py`): reads all CSV files, calculates the mean travel time for each setting and draws one graph.
 
