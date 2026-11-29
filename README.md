@@ -71,6 +71,7 @@ Working prototype (v0.1). Both firmware modes run on the hardware. The mounts ar
 
 - The full parts list with links and prices is in [`bom/bom.csv`](bom/bom.csv).
 - Wiring diagrams are in [`Electronics/`](Electronics/).
+- Technical drawings of the printed parts are in [`drawings/`](drawings/): [Base v1](drawings/LA-001_Base_v1.pdf), [Idler mount v2](drawings/LA-002_IdlerMount_v2.pdf), [Motor mount v2](drawings/LA-003_MotorMount_v2.pdf), [Mounting plate v1](drawings/LA-004_MountingPlate_v1.pdf).
 - Pin assignments: DIR_PIN = 19; STEP_PIN = 18;
 
 ## Getting started
