@@ -5,9 +5,18 @@
 
 ## Demonstration
 
-| Automatic Motion | Manual Jog Control |
-|:---:|:---:|
-| <img src="Docs/images/demo_motionTest.gif" width="300"> | <img src="Docs/images/demo_manualJog.gif" width="300"> |
+<div align="center">
+<table>
+<tr>
+<th align="center">Automatic Motion</th>
+<th align="center">Manual Jog Control</th>
+</tr>
+<tr>
+<td align="center"><img src="Docs/images/demo_motionTest.gif" width="300"></td>
+<td align="center"><img src="Docs/images/demo_manualJog.gif" width="300"></td>
+</tr>
+</table>
+</div>
 
 
 ## Assembled Linear Actuator
@@ -16,8 +25,8 @@ The assembled linear actuator features custom-designed
 3D-printed components, an MGN9 linear guide and a 
 NEMA 17 stepper motor with a GT2 belt drive.
 
-<p align="left">
-  <img src="Docs/images/Assembly.png" width="500">
+<p align="center">
+  <img src="Docs/images/Assembly.png" width="600">
 </p>
 
 
@@ -42,6 +51,7 @@ Working prototype (v0.1). Both firmware modes run on the hardware. The mounts ar
 | Controller | ESP32 dev board (USB-C) |
 | Supply voltage | 12 V, 5 A |
 | Belt and pulley | GT2 belt (2 mm pitch), 20-tooth drive pulley: 40 mm of travel per motor revolution |
+| Max speed | Reliable up to 100,000 steps/s² acceleration (about 22,000 steps/s peak over the full travel), see [speed test](Tests/SpeedTest/README.md) |
 | Printed parts material | PLA (PETG planned) |
 | Parts cost | about 74 EUR for the items with known prices, see [BOM](bom/bom.csv) |
 
@@ -50,6 +60,7 @@ Working prototype (v0.1). Both firmware modes run on the hardware. The mounts ar
 - **Manual jog:** move the carriage with push buttons (`Firmware/ManualJog`).
 - **Automatic motion test:** repeated back-and-forth movement (`Firmware/MotionTest`).
 - **Mechanical end stoppers** on the base as a safety net if the code drives the carriage too far.
+- **Speed test:** finds the speed limit of the actuator, see [`Tests/SpeedTest`](Tests/SpeedTest/README.md).
 
 ## Repository structure
 
@@ -61,6 +72,7 @@ Working prototype (v0.1). Both firmware modes run on the hardware. The mounts ar
 ├── Firmware/
 │   ├── MotionTest/
 │   └── ManualJog/
+├── Tests/            speed test: data, scripts and results
 ├── bom/              bill of materials (bom.csv)
 ├── drawings/         technical drawings (PDF)
 └── README.md
@@ -100,7 +112,7 @@ I forgot to save v1 of the Idler mount and Motor mount, so only v2 of both is pr
 - Idler mount v3: correct the clearance holes to 3.5 mm.
 - Base v2: align the holes with the rail, make the stoppers thicker.
 - Reprint in PETG and reduce material use.
-- Measure travel, speed, load and repeatability and fill in the specification table.
+- Measure travel, load and repeatability and fill in the rest of the specification table.
 
 ## License
 
